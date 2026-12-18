@@ -1,0 +1,1 @@
+32 Road Networks: multi-source Dijkstra in pure Python — flat int parsing, roads and heap entries packed into single ints, distances summed as nodes settle.
